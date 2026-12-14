@@ -1,3 +1,8 @@
 Devanagari Handwritten Character Dataset (DHCD)
-UCI dataset: https://archive.ics.uci.edu/dataset/389/devanagari+handwritten+character+dataset
-Original dataset repository: https://github.com/Prasanna1991/DHCD_Dataset
+UCI Machine Learning Repository
+https://archive.ics.uci.edu/dataset/389/devanagari+handwritten+character+dataset
+Original archive: https://archive.ics.uci.edu/static/public/389/devanagari+handwritten+character+dataset.zip
+Total: 92,000 labeled PNG images (46 classes; 32 x 32 pixels).
+Training: 78,200; Testing: 13,800.
+The full dataset is not included here due to its size.
+Generate dhcd_sample.zip in Jupyter (46 representative PNG images and sample_labels.csv) and place it in this Data folder.
